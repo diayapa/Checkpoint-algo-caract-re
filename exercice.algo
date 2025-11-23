@@ -1,0 +1,11 @@
+ALGORITHM somme_trois_nombres
+VAR
+    num1,num2,num3,somme : entier
+BEGIN
+    lire(num1)
+    lire(num2)
+    lire(num3)
+
+    somme<-num1+num2+num3
+    ecrire("La somme des trois nombre est:", somme)
+END

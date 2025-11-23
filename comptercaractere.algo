@@ -1,0 +1,42 @@
+ALGORITHM comptercaractere
+    VAR
+        longueur,nb_mots,nb_voyelles: caractères
+
+        longueur <- 0
+        nb_mots <- 0
+        nb_voyelles <- 0
+
+    BEGIN
+   
+        Lire (CaractereC)
+    
+        // On suppose que toute phrase non vide commence par un mot
+        nb_mots <- 1 
+    
+    
+        TANTQUE (CaractereC <> '.') FAIRE
+            
+            longueur <- longueur + 1
+            
+            SI (CaractereC EST ÉGAL À ' ') ALORS
+                nb_mots <- nb_mots + 1
+            FIN
+            
+            SI (CaractereC EST DANS ['a', 'e', 'i', 'o', 'u', 'y', 'A', 'E', 'I', 'O', 'U', 'Y']) ALORS
+                nb_voyelles <- nb_voyelles + 1
+            FIN 
+            
+            // Lire le caractère suivant
+            Lire CaractereC
+            
+        FIN TANTQUE
+        
+        
+        longueur <- longueur + 1
+        
+    
+        AFFICHER "Longueur totale : ", longueur
+        AFFICHER "Nombre de mots : ", nb_mots
+        AFFICHER "Nombre de voyelles : ", nb_voyelles
+    
+    END
